@@ -8,6 +8,7 @@ Most of my work is in private repositories. What is public here is what I build 
 - [Raspberry-Pi-E-Ink-Dashboard](https://github.com/zoharsf/Raspberry-Pi-E-Ink-Dashboard): a tri-colour e-ink desk dashboard on a Raspberry Pi.
 - [thermal-printer-telegram-bot](https://github.com/zoharsf/thermal-printer-telegram-bot): friends send text and images to a Bluetooth thermal printer through Telegram.
 - [image-aligner](https://github.com/zoharsf/image-aligner): aligns a burst of photos to a reference frame and renders an MP4 or GIF.
+- [claude-code-tools](https://github.com/zoharsf/claude-code-tools): a Claude Code status line that shows how fast you are using your rate limit.
 
 **Teaching**
 - [embedded-electronics-101](https://github.com/zoharsf/embedded-electronics-101): a three-workshop ESP32 series for beginners, which I taught to a group of about 20 software developers.
